@@ -2,6 +2,7 @@ filetype plugin indent on
 
 set number
 set relativenumber
+set ruler
 
 set softtabstop=4
 set tabstop=4
@@ -20,6 +21,7 @@ set autochdir
 set showmatch
 set showcmd
 set hlsearch
+set wildmenu
 set clipboard=unnamedplus
 
 syntax on
@@ -30,6 +32,7 @@ hi Comment ctermfg=63
 
 let mapleader = " "
 nnoremap <leader>m :make<CR>:cwindow<CR>
+nnoremap <leader>r :w<CR> :!python %<CR>
 
 set makeprg=gcc\ -Wall\ -Wpedantic\ -Wextra\ -std=gnu99\ -g\ -o\ %<\ %
 set errorformat=%f:%l:\ %m
