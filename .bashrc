@@ -8,11 +8,7 @@ export EDITOR='vim'
 export moscow='192.168.250.45'
 export kyoto='192.168.250.42'
 
-set -o vi
-
 PS1='[\u@\h \W]\$ '
 
 alias ls="ls --color -F"
 alias ll="ls --color -lrth"
-
-bind '"\C-x\C-e": edit-and-execute-command'
